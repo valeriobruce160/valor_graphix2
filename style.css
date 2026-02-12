@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'montserrat', 'inter';
+}
+
+body {
+  line-height: 1.6;
+  color: #581758;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #d580eb;
+  color: #9c3cc2;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #c31cec;
+}
+
+nav a {
+  color: #5f256b;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.menu {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Hero */
+.hero {
+  height: 90vh;
+  background: linear-gradient(to right, #d540e9, #333);
+  color: rgb(100, 41, 97);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: #bd26d1;
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Sections */
+.section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.section.dark {
+  background: #8c418f;
+  color: rgb(85, 41, 88);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card {
+  padding: 40px;
+  background: #b86bc2;
+  font-weight: bold;
+}
+
+/* Portfolio */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.box {
+  height: 150px;
+  background: #b973c2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Form */
+form {
+  max-width: 400px;
+  margin: auto;
+}
+
+input, textarea, button {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+}
+
+button {
+  background: #b339be;
+  border: none;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  padding: 20px;
+  background: #000;
+  color: rgb(179, 72, 189);
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav {
+    display: none;
+    flex-direction: column;
+    background: #a54ebb;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+  }
+
+  nav a {
+    padding: 15px;
+  }
+
+  .menu {
+    display: block;
+  }
+}
